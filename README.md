@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SkillSwap
 
 A full-stack MERN marketplace where university students exchange skills **without involving money**.
@@ -65,3 +66,7 @@ After running `npm run seed`, you can use the **1-click Demo Login buttons** on 
 
 ## Security Note
 - `.env` is git-ignored; never commit secrets or API keys. Only `.env.example` is tracked.
+=======
+# Skillswap
+Skills exchange website
+>>>>>>> d8ef192c62e6184ea77e3fcd736e63acd33b4422
